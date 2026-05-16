@@ -1,0 +1,14 @@
+pandas
+scikit-learn
+xgboost
+lightgbm
+shap
+sqlalchemy 
+passlib 
+python-multipart 
+pyjwt
+pydantic
+argon2-cffi
+flask
+joblib
+numpy
